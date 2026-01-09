@@ -50,9 +50,9 @@
     "mocha": "^10.4.0",
     "typescript": "^5.4.5"
   },
-  "license": "ISC",
+  "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jimmystridh/close-all-non-terminal-tabs.git"
+    "url": "https://github.com/jimmystridh/vscode-close-all-non-terminal-tabs.git"
   }
 }
