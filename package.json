@@ -1,0 +1,58 @@
+{
+  "name": "close-all-non-terminal-tabs",
+  "displayName": "Close All Non-terminal Tabs",
+  "description": "Adds a command to close all tabs except terminal editors.",
+  "version": "0.1.1",
+  "publisher": "jimmystridh",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:close-all-non-terminal-tabs.closeNonTerminalTabs"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "close-all-non-terminal-tabs.closeNonTerminalTabs",
+        "title": "Close All Non-terminal Tabs"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "close-all-non-terminal-tabs.closeNonTerminalTabs"
+        }
+      ],
+      "editor/title/context": [
+        {
+          "command": "close-all-non-terminal-tabs.closeNonTerminalTabs",
+          "group": "navigation@9"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^18.19.31",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^2.3.8",
+    "glob": "^10.3.12",
+    "mocha": "^10.4.0",
+    "typescript": "^5.4.5"
+  },
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jimmystridh/close-all-non-terminal-tabs.git"
+  }
+}
